@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="390" viewBox="0 0 800 390" role="img" aria-labelledby="title desc">
+  <title id="title">Assinatura do Apostolado Videre para a página inicial</title>
+  <desc id="desc">Cruz dourada circunscrita e centralizada acima de Apostolado em vermelho e Videre em azul.</desc>
+  <g>
+    <circle cx="400" cy="85" r="44" fill="none" stroke="#C1963C" stroke-width="2.5" />
+    <circle cx="400" cy="85" r="37" fill="none" stroke="#C1963C" stroke-width="1.25" opacity="0.45" />
+    <text x="400" y="86" fill="#C1963C" font-family="Georgia, 'Times New Roman', serif" font-size="44" text-anchor="middle" dominant-baseline="middle">✠</text>
+  </g>
+  <text x="400" y="214" fill="#930F1A" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="11" text-anchor="middle">APOSTOLADO</text>
+  <text x="400" y="331" fill="#0B2A56" font-family="Georgia, 'Times New Roman', serif" font-size="108" font-weight="400" letter-spacing="16" text-anchor="middle">VIDERE</text>
+</svg>

@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Conheça o Apostolado Videre e seu patrono, o Servo de Deus Marcelo Henrique Câmara."
+    />
+    <title>Conheça o Apostolado · Videre</title>
+    <link rel="canonical" href="https://nikosso.github.io/preces/apostolado.html" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#faf4e7" />
+    <meta name="apple-mobile-web-app-title" content="Apostolado Videre" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Apostolado Videre" />
+    <meta property="og:title" content="Conheça o Apostolado · Videre" />
+    <meta
+      property="og:description"
+      content="Conheça a identidade, a missão e o patrono do Apostolado Videre."
+    />
+    <meta
+      property="og:image"
+      content="https://nikosso.github.io/preces/preview-apostolado.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Logo institucional do Apostolado Videre" />
+    <meta
+      property="og:url"
+      content="https://nikosso.github.io/preces/apostolado.html"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Conheça o Apostolado · Videre" />
+    <meta
+      name="twitter:description"
+      content="Conheça a identidade, a missão e o patrono do Apostolado Videre."
+    />
+    <meta
+      name="twitter:image"
+      content="https://nikosso.github.io/preces/preview-apostolado.png"
+    />
+    <style>
+      :root {
+        --paper: #faf4e7;
+        --paper-deep: #f1e7d4;
+        --surface: #fffdf7;
+        --ink: #172c4c;
+        --muted: #656054;
+        --line: #dfcda9;
+        --accent: #795919;
+        --blue: #0b2a56;
+        --red: #930f1a;
+        --gold: #c1963c;
+        --shadow: 0 24px 70px rgba(23, 44, 76, 0.1);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 28px;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 92% 4%, #fffaf0 0, transparent 24rem),
+          var(--paper);
+        font-family: Georgia, "Times New Roman", serif;
+      }
+
+      a {
+        color: inherit;
+        text-underline-offset: 4px;
+      }
+
+      a:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 5px;
+      }
+
+      .skip-link {
+        position: fixed;
+        top: -100px;
+        left: 18px;
+        z-index: 20;
+        padding: 12px 16px;
+        color: white;
+        background: var(--blue);
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+      }
+
+      .skip-link:focus {
+        top: 16px;
+      }
+
+      .topbar {
+        border-top: 5px solid var(--red);
+        border-bottom: 1px solid var(--line);
+        background: rgba(250, 244, 231, 0.94);
+      }
+
+      .topbar-inner {
+        width: min(1180px, calc(100% - 40px));
+        min-height: 82px;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 13px;
+        text-decoration: none;
+      }
+
+      .brand-mark {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        border: 1px solid var(--gold);
+        border-radius: 50%;
+        color: var(--gold);
+        font-size: 21px;
+      }
+
+      .brand-text {
+        display: grid;
+        gap: 2px;
+      }
+
+      .brand-text strong {
+        color: var(--blue);
+        font-size: 18px;
+        font-weight: normal;
+        letter-spacing: 0.16em;
+      }
+
+      .brand-text small {
+        color: var(--red);
+        font-family: Arial, sans-serif;
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        font-family: Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      nav a {
+        text-decoration: none;
+      }
+
+      nav a:hover {
+        color: var(--red);
+      }
+
+      .home-link {
+        padding: 10px 15px;
+        border: 1px solid var(--line);
+      }
+
+      .home-link:hover {
+        border-color: var(--red);
+      }
+
+      main {
+        overflow: hidden;
+      }
+
+      .hero {
+        position: relative;
+        width: min(1180px, calc(100% - 40px));
+        margin: 64px auto 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
+        gap: clamp(48px, 8vw, 100px);
+        align-items: center;
+        padding: clamp(44px, 7vw, 82px) clamp(26px, 6vw, 72px);
+        border: 1px solid var(--line);
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        bottom: 16px;
+        left: 16px;
+        border: 1px solid rgba(193, 150, 60, 0.42);
+        pointer-events: none;
+      }
+
+      .hero-copy,
+      .hero-crest {
+        position: relative;
+        z-index: 1;
+        min-width: 0;
+      }
+
+      .eyebrow {
+        margin: 0 0 17px;
+        color: var(--red);
+        font-family: Arial, sans-serif;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 720px;
+        margin-bottom: 24px;
+        color: var(--blue);
+        font-size: clamp(47px, 7.2vw, 88px);
+        font-weight: normal;
+        letter-spacing: -0.035em;
+        line-height: 0.97;
+      }
+
+      .hero-lead {
+        max-width: 650px;
+        margin-bottom: 30px;
+        color: var(--muted);
+        font-size: clamp(18px, 2vw, 21px);
+        line-height: 1.7;
+      }
+
+      .hero-motto {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        margin: 0;
+        color: var(--red);
+        font-size: 15px;
+        font-style: italic;
+      }
+
+      .hero-motto::before {
+        content: "";
+        width: 42px;
+        height: 1px;
+        background: var(--gold);
+      }
+
+      .hero-crest {
+        display: grid;
+        place-items: center;
+        margin: 0;
+        align-self: center;
+      }
+
+      .hero-crest img {
+        display: block;
+        width: min(100%, 390px);
+        height: auto;
+        filter: drop-shadow(0 20px 22px rgba(23, 44, 76, 0.18));
+      }
+
+      .section {
+        width: min(1050px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 112px 0;
+      }
+
+      .section-heading {
+        display: grid;
+        grid-template-columns: 110px minmax(0, 1fr);
+        gap: 34px;
+        align-items: start;
+        margin-bottom: 48px;
+      }
+
+      .section-number {
+        padding-top: 10px;
+        border-top: 2px solid var(--red);
+        color: var(--red);
+        font-family: Arial, sans-serif;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+      }
+
+      .section-heading h2 {
+        max-width: 720px;
+        margin-bottom: 15px;
+        color: var(--blue);
+        font-size: clamp(37px, 5vw, 60px);
+        font-weight: normal;
+        line-height: 1.05;
+      }
+
+      .section-heading p {
+        max-width: 680px;
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.7;
+      }
+
+      .pillars {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .pillar {
+        min-height: 235px;
+        padding: 34px 28px;
+      }
+
+      .pillar + .pillar {
+        border-left: 1px solid var(--line);
+      }
+
+      .pillar-icon {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        margin-bottom: 34px;
+        border: 1px solid var(--gold);
+        border-radius: 50%;
+        color: var(--red);
+        font-size: 15px;
+      }
+
+      .pillar h3 {
+        margin-bottom: 12px;
+        color: var(--blue);
+        font-size: 22px;
+        font-weight: normal;
+      }
+
+      .pillar p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      .patron-section {
+        width: 100%;
+        padding: 112px 0;
+        color: #f8f2e7;
+        background: var(--blue);
+      }
+
+      .patron-section-inner {
+        width: min(1050px, calc(100% - 40px));
+        margin: auto;
+      }
+
+      .patron-section .section-number {
+        border-color: var(--gold);
+        color: #e6c77d;
+      }
+
+      .patron-section .section-heading h2 {
+        color: #fffdf7;
+      }
+
+      .patron-section .section-heading p {
+        color: #cbc8c1;
+      }
+
+      .biography-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.22fr) minmax(260px, 0.78fr);
+        gap: clamp(45px, 8vw, 100px);
+      }
+
+      .biography {
+        font-size: 18px;
+        line-height: 1.8;
+      }
+
+      .biography p:last-child {
+        margin-bottom: 0;
+      }
+
+      blockquote {
+        margin: 42px 0 0;
+        padding: 27px 0 0 28px;
+        border-top: 1px solid rgba(223, 205, 169, 0.3);
+        border-left: 3px solid var(--gold);
+        color: #f2ddaa;
+        font-size: clamp(22px, 3vw, 30px);
+        font-style: italic;
+        line-height: 1.4;
+      }
+
+      blockquote cite {
+        display: block;
+        margin-top: 13px;
+        color: #aeb6c2;
+        font-family: Arial, sans-serif;
+        font-size: 9px;
+        font-style: normal;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .facts {
+        margin: 0;
+        border-top: 1px solid rgba(223, 205, 169, 0.35);
+      }
+
+      .fact {
+        padding: 22px 0;
+        border-bottom: 1px solid rgba(223, 205, 169, 0.25);
+      }
+
+      .fact dt {
+        margin-bottom: 7px;
+        color: #e6c77d;
+        font-family: Arial, sans-serif;
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .fact dd {
+        margin: 0;
+        color: #fffdf7;
+        font-size: 16px;
+        line-height: 1.55;
+      }
+
+      .cause-note {
+        margin-top: 25px;
+        padding: 20px;
+        border: 1px solid rgba(193, 150, 60, 0.5);
+        color: #d7d6d2;
+        font-size: 13px;
+        line-height: 1.65;
+      }
+
+      .cause-note strong {
+        color: #f2ddaa;
+      }
+
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin-top: 4px;
+        border-top: 1px solid var(--line);
+      }
+
+      .timeline-item {
+        position: relative;
+        padding: 33px 27px 0 0;
+      }
+
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        top: -6px;
+        left: 0;
+        width: 11px;
+        height: 11px;
+        border: 2px solid var(--paper);
+        border-radius: 50%;
+        background: var(--red);
+        box-shadow: 0 0 0 1px var(--red);
+      }
+
+      .year {
+        display: block;
+        margin-bottom: 12px;
+        color: var(--red);
+        font-family: Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+      }
+
+      .timeline-item h3 {
+        margin-bottom: 9px;
+        color: var(--blue);
+        font-size: 19px;
+        font-weight: normal;
+      }
+
+      .timeline-item p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.65;
+      }
+
+      .sources {
+        width: min(1050px, calc(100% - 40px));
+        margin: 0 auto 90px;
+        padding: 30px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+      }
+
+      .sources h2 {
+        margin-bottom: 18px;
+        color: var(--blue);
+        font-size: 22px;
+        font-weight: normal;
+      }
+
+      .source-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+      }
+
+      .source-links a {
+        color: var(--accent);
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .source-links a:hover {
+        color: var(--red);
+      }
+
+      footer {
+        padding: 44px 20px;
+        border-top: 3px double var(--gold);
+        text-align: center;
+      }
+
+      footer p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 13px;
+        font-style: italic;
+      }
+
+      @media (max-width: 850px) {
+        nav a:not(.home-link) {
+          display: none;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-crest img {
+          width: min(65vw, 340px);
+        }
+
+        .pillars {
+          grid-template-columns: 1fr;
+        }
+
+        .pillar {
+          min-height: 0;
+        }
+
+        .pillar + .pillar {
+          border-top: 1px solid var(--line);
+          border-left: 0;
+        }
+
+        .biography-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .timeline {
+          grid-template-columns: repeat(2, 1fr);
+          row-gap: 45px;
+          border-top: 0;
+        }
+
+        .timeline-item {
+          border-top: 1px solid var(--line);
+        }
+      }
+
+      @media (max-width: 560px) {
+        .topbar-inner,
+        .hero,
+        .section,
+        .patron-section-inner,
+        .sources {
+          width: calc(100% - 28px);
+        }
+
+        .topbar-inner {
+          min-height: 72px;
+        }
+
+        .brand-mark {
+          width: 34px;
+          height: 34px;
+        }
+
+        .brand-text strong {
+          font-size: 15px;
+        }
+
+        .home-link {
+          padding: 9px 10px;
+          font-size: 9px;
+        }
+
+        .hero {
+          margin-top: 28px;
+          padding: 50px 28px;
+        }
+
+        .hero::before {
+          top: 10px;
+          right: 10px;
+          bottom: 10px;
+          left: 10px;
+        }
+
+        .hero-crest img {
+          width: min(72vw, 280px);
+        }
+
+        .section,
+        .patron-section {
+          padding-top: 78px;
+          padding-bottom: 78px;
+        }
+
+        .section-heading {
+          grid-template-columns: 1fr;
+          gap: 22px;
+        }
+
+        .section-number {
+          width: 75px;
+        }
+
+        .timeline {
+          grid-template-columns: 1fr;
+        }
+
+        .source-links {
+          display: grid;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      @media print {
+        .topbar,
+        .skip-link {
+          display: none;
+        }
+
+        body {
+          background: white;
+        }
+
+        .hero {
+          margin-top: 0;
+          box-shadow: none;
+        }
+
+        .patron-section {
+          color: var(--ink);
+          background: white;
+        }
+
+        .patron-section .section-heading h2,
+        .patron-section .section-heading p,
+        .fact dd,
+        .biography {
+          color: var(--ink);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir ao conteúdo</a>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html" aria-label="Apostolado Videre — início">
+          <span class="brand-mark" aria-hidden="true">✠</span>
+          <span class="brand-text">
+            <small>Apostolado</small>
+            <strong>VIDERE</strong>
+          </span>
+        </a>
+        <nav aria-label="Navegação da página">
+          <a href="#apostolado">O apostolado</a>
+          <a href="#patrono">Nosso patrono</a>
+          <a class="home-link" href="index.html">Voltar ao início</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="titulo-principal">
+        <div class="hero-copy">
+          <p class="eyebrow">Conheça o Apostolado</p>
+          <h1 id="titulo-principal">Ver todas as coisas à luz de Cristo.</h1>
+          <p class="hero-lead">
+            Uma proposta de oração, formação e vida cristã para quem deseja
+            encontrar Deus no cotidiano e transformar cada dever em ocasião de
+            amor e serviço.
+          </p>
+          <p class="hero-motto" lang="la">Omnia in lumine Christi</p>
+        </div>
+
+        <figure class="hero-crest">
+          <img
+            src="brasao-apostolado.png"
+            alt="Brasão do Apostolado Videre, com o Sagrado Coração de Jesus, o monograma de Cristo, um livro aberto e o lema Omnia in lumine Christi"
+            width="1266"
+            height="1385"
+          />
+        </figure>
+      </section>
+
+      <section class="section" id="apostolado" aria-labelledby="titulo-apostolado">
+        <div class="section-heading">
+          <span class="section-number">01 · VIDERE</span>
+          <div>
+            <p class="eyebrow">Nossa identidade</p>
+            <h2 id="titulo-apostolado">Uma fé que alcança a vida inteira.</h2>
+            <p>
+              O Apostolado Videre busca ajudar cada pessoa a cultivar uma vida
+              interior sólida e a reconhecer a presença de Cristo na oração, no
+              estudo, no trabalho, na família e no serviço ao próximo.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true">✦</span>
+            <h3>Oração</h3>
+            <p>
+              Recolher o coração, alimentar a amizade com Deus, nosso Pai, e deixar que a
+              oração dê unidade a cada parte do dia.
+            </p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true">V</span>
+            <h3>Formação</h3>
+            <p>
+              Conhecer a fé com profundidade para contemplar a realidade com
+              inteligência, liberdade e fidelidade à Santa Igreja.
+            </p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true">+</span>
+            <h3>Missão</h3>
+            <p>
+              Levar a luz de Cristo à todos os ambientes por meio da amizade,
+              do testemunho e de um trabalho bem realizado.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="patron-section" id="patrono" aria-labelledby="titulo-patrono">
+        <div class="patron-section-inner">
+          <div class="section-heading">
+            <span class="section-number">02 · PATRONO</span>
+            <div>
+              <p class="eyebrow">Santidade no cotidiano</p>
+              <h2 id="titulo-patrono">Marcelo Henrique Câmara</h2>
+              <p>
+                Jovem leigo, professor e Promotor de Justiça, Marcelo viveu a
+                busca da santidade no coração das realidades ordinárias.
+              </p>
+            </div>
+          </div>
+
+          <div class="biography-grid">
+            <div class="biography">
+              <p>
+                Nascido em Florianópolis, em 1979, Marcelo formou-se e tornou-se
+                mestre em Direito pela Universidade Federal de Santa Catarina.
+                Atuou como professor universitário e, depois, como Promotor de
+                Justiça de Santa Catarina.
+              </p>
+              <p>
+                Sua conversão ganhou novo impulso em um retiro do Movimento de
+                Emaús. Na Paróquia Sagrado Coração de Jesus, nos Ingleses,
+                serviu como catequista de adultos e ministro extraordinário da
+                Sagrada Comunhão. Mais tarde, encontrou na espiritualidade do
+                Opus Dei um caminho para santificar o trabalho e os deveres
+                cotidianos.
+              </p>
+              <p>
+                Durante anos de tratamento contra um linfoma linfoblástico,
+                manteve-se dedicado à oração, aos estudos e ao serviço. Faleceu
+                aos 28 anos, em 20 de março de 2008, Quinta-feira Santa, com
+                fama de santidade.
+              </p>
+
+              <blockquote>
+                “Tudo, à luz de Cristo, parece tão diferente, mais belo, mais
+                cordial, mais pleno de significado.”
+                <cite>Marcelo Henrique Câmara</cite>
+              </blockquote>
+            </div>
+
+            <div>
+              <dl class="facts">
+                <div class="fact">
+                  <dt>Vocação</dt>
+                  <dd>Fiel leigo e supernumerário do Opus Dei</dd>
+                </div>
+                <div class="fact">
+                  <dt>Profissão</dt>
+                  <dd>Professor universitário e Promotor de Justiça</dd>
+                </div>
+                <div class="fact">
+                  <dt>Apostolado</dt>
+                  <dd>Juventude, catequese e serviço paroquial</dd>
+                </div>
+                <div class="fact">
+                  <dt>Causa de beatificação</dt>
+                  <dd>Em fase romana desde 2024</dd>
+                </div>
+              </dl>
+
+              <p class="cause-note">
+                <strong>Sobre o título:</strong> “Servo de Deus” indica que a
+                causa de beatificação foi oficialmente aberta. Não equivale
+                ainda ao reconhecimento de venerabilidade, beatificação ou
+                canonização pela Igreja.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titulo-caminho">
+        <div class="section-heading">
+          <span class="section-number">03 · CAMINHO</span>
+          <div>
+            <p class="eyebrow">Uma vida breve e fecunda</p>
+            <h2 id="titulo-caminho">Marcos de uma vida entregue.</h2>
+          </div>
+        </div>
+
+        <div class="timeline" aria-label="Linha do tempo de Marcelo Câmara">
+          <article class="timeline-item">
+            <span class="year">1979</span>
+            <h3>Nascimento</h3>
+            <p>Nasce em Florianópolis, onde viveria toda a sua vida.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="year">1997</span>
+            <h3>Conversão</h3>
+            <p>Participa de um retiro do Movimento de Emaús e aprofunda sua fé.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="year">2008</span>
+            <h3>Oferta</h3>
+            <p>Falece na Quinta-feira Santa, aos 28 anos, com fama de santidade.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="year">2024</span>
+            <h3>Fase romana</h3>
+            <p>A etapa arquidiocesana é concluída e a causa segue para Roma.</p>
+          </article>
+        </div>
+      </section>
+
+      <aside class="sources" aria-labelledby="titulo-fontes">
+        <h2 id="titulo-fontes">Fontes e saiba mais</h2>
+        <div class="source-links">
+          <a href="https://arquifln.org.br/juventude/desenho-animado-conta-a-vida-do-servo-de-deus-marcelo-camara" target="_blank" rel="noopener noreferrer">
+            Arquidiocese de Florianópolis ↗
+          </a>
+          <a href="https://marcelocamara.org.br/a-vida-do-marcelo/" target="_blank" rel="noopener noreferrer">
+            Associação Marcelo Henrique Câmara ↗
+          </a>
+          <a href="https://www.vaticannews.va/pt/mundo/news/2026-06/documentario-lumine-promotor-justica-marcelo-camara-26.html" target="_blank" rel="noopener noreferrer">
+            Vatican News ↗
+          </a>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p lang="la">Omnia in lumine Christi · Tudo à luz de Cristo</p>
+    </footer>
+  </body>
+</html>
